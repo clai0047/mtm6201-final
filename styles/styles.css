@@ -436,80 +436,146 @@ body {
         max-width: 420px;
     }
 
+    /* MISSION SECTION MOBILE ADJUSTMENTS */
+
+    .mission-content {
+        /* Reduces spacing on smaller screens */
+        padding: 35px 6%;
+    }
+
+    .mission-content h2 {
+        /* Makes the heading fit smaller screens */
+        font-size: 30px;
+    }
+
+    .mission-content p {
+        /* Improves paragraph readability */
+        font-size: 16px;
+    }
+
 
 }
 
+                                /* =========================================
+                                COMMUNITY IMAGE AND MISSION SECTION
+
+                                Displays the community illustration across
+                                the page, followed by the mission statement.
+
+                                HTML elements:
+                                - .mission-section
+                                - .community-image
+                                - .mission-content
+                                - .mission-button
+                                ========================================= */
+
+/* Main mission section */
 .mission-section {
+    /* Cream background from the brand palette */
     background-color: #f3dfc3;
-    padding: 70px 5%;
-}
 
-.mission-container {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    gap: 60px;
-}
-
-.mission-image {
-    flex: 1;
-}
-
-.mission-image img {
-    display: block;
+    /* Uses the full available page width */
     width: 100%;
-    height: auto;
-    border-radius: 12px;
-}
 
-.mission-content {
-    flex: 1;
-}
-
-.mission-content h2 {
-    font-size: 38px;
-    color: #315d40;
-}
-
-.mission-content p {
-    font-size: 17px;
-    line-height: 1.7;
-    color: #17374e;
-}
-
-.mission-button {
-    display: inline-block;
-    background-color: #f8b18a;
-    color: #17374e;
-    padding: 14px 24px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.mission-button:hover,
-.mission-button:focus {
-    background-color: #e99b70;
-}
-
-/* Full-width community image */
-.mission-section {
-    width: 100%;
-    padding: 0;
+    /* Removes unwanted outer spacing */
     margin: 0;
+    padding: 0;
 }
 
+/* Community illustration */
 .community-image {
+    /* Removes unwanted inline image spacing */
     display: block;
+
+    /* Makes the image fill the available width */
     width: 100%;
+
+    /* Maintains the original image proportions */
     height: auto;
 }
 
-/* Mission text underneath the image */
+/* Mission text container */
 .mission-content {
+    /* Restricts text width for readability */
     max-width: 900px;
+
+    /* Centres the content horizontally */
     margin: 0 auto;
+
+    /* Adds breathing room around the content */
     padding: 50px 5%;
+
+    /* Centres the heading, text and button */
+    text-align: center;
 }
 
+/* Mission heading */
+.mission-content h2 {
+    /* Controls heading size */
+    font-size: 38px;
+
+    /* Forest-green brand colour */
+    color: #315d40;
+
+    /* Adds spacing below the heading */
+    margin-bottom: 20px;
+}
+
+/* Mission paragraphs */
+.mission-content p {
+    /* Controls paragraph size */
+    font-size: 17px;
+
+    /* Improves readability */
+    line-height: 1.7;
+
+    /* Navy brand colour */
+    color: #17374e;
+
+    /* Adds space between paragraphs */
+    margin-bottom: 18px;
+}
+
+/* Mission call-to-action button */
+.mission-button {
+    /* Displays the link as a button */
+    display: inline-block;
+
+    /* Peach background */
+    background-color: #f8b18a;
+
+    /* Navy text */
+    color: #17374e;
+
+    /* Controls button spacing */
+    padding: 14px 24px;
+
+    /* Rounded corners */
+    border-radius: 8px;
+
+    /* Removes link underline */
+    text-decoration: none;
+
+    /* Makes text bold */
+    font-weight: bold;
+
+    /* Smooth hover animation */
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Mission button hover effect */
+.mission-button:hover,
+.mission-button:focus-visible {
+    /* Darker peach when interacting */
+    background-color: #e99b70;
+
+    /* Slight upward movement */
+    transform: translateY(-2px);
+}
+
+/* Visible keyboard focus indicator */
+.mission-button:focus-visible {
+    outline: 3px solid #315d40;
+    outline-offset: 3px;
+}

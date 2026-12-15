@@ -123,67 +123,172 @@ body {
     padding: 10px;
     z-index: 10;
 }
+                                        /* =========================================
+                                        HERO SECTION
+
+                                        The hero section introduces the main purpose
+                                        of Pawsitive Futures.
+
+                                        Layout:
+                                        - Two-column desktop layout
+                                        - Text content on the left
+                                        - Mission illustration on the right
+                                        - Responsive layout for smaller devices
+
+                                        Design:
+                                        - Cream background
+                                        - Navy and forest-green typography
+                                        - Peach call-to-action button
+                                        ========================================= */
 
 
-/* Hero section layout */
+
+                                        /* =========================================
+                                        HERO SECTION LAYOUT
+
+                                        Creates a two-column layout on desktop.
+                                        Text appears on the left and the mission
+                                        illustration appears on the right.
+
+                                        The layout adjusts for smaller screens
+                                        using responsive media queries.
+                                        ========================================= */
+
 .hero {
+    /* Cream background from the Figma design */
     background-color: #f3dfc3;
+
+    /* Adds space above and below the hero content */
     padding: 60px 5%;
 }
 
 .hero-container {
+    /* Prevents content from becoming too wide */
     max-width: 1200px;
+
+    /* Centres the hero content horizontally */
     margin: 0 auto;
+
+    /* Places text and illustration side by side */
     display: flex;
+
+    /* Vertically aligns both columns */
     align-items: center;
+
+    /* Distributes available space between columns */
     justify-content: space-between;
-    gap: 40px;
+
+    /* Creates space between the text and illustration */
+    gap: 48px;
 }
 
 .hero-content {
+    /* Allows the text column to share available space */
     flex: 1;
+
+    /* Prevents text from becoming excessively wide */
+    max-width: 550px;
 }
 
 .hero-content h1 {
+    /* Controls the main heading size */
     font-size: 48px;
+
+    /* Uses the website's navy brand colour */
     color: #17374e;
+
+    /* Controls spacing between heading lines */
     line-height: 1.2;
+
+    /* Removes default top spacing */
+    margin-top: 0;
+
+    /* Adds space below the heading */
+    margin-bottom: 15px;
 }
 
 .hero-content h1 span {
+    /* Places Bright Future on a new line */
     display: block;
+
+    /* Uses the forest-green brand colour */
     color: #315d40;
 }
 
 .hero-content p {
+    /* Controls paragraph text size */
     font-size: 18px;
+
+    /* Improves readability */
     line-height: 1.6;
+
+    /* Limits paragraph width */
     max-width: 450px;
+
+    /* Adds space before the button */
+    margin-bottom: 20px;
 }
 
 .hero-button {
+    /* Makes the link behave like a button */
     display: inline-block;
+
+    /* Peach background from the brand palette */
     background-color: #f8b18a;
+
+    /* Navy button text */
     color: #17374e;
+
+    /* Controls button dimensions */
     padding: 14px 24px;
+
+    /* Creates rounded button corners */
     border-radius: 8px;
+
+    /* Removes the default link underline */
     text-decoration: none;
+
+    /* Makes button text bold */
     font-weight: bold;
+
+    /* Smoothly animates hover changes */
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
 }
 
+/* Button hover and keyboard focus effects */
 .hero-button:hover,
-.hero-button:focus {
+.hero-button:focus-visible {
+    /* Slightly darker peach when interacting */
     background-color: #e99b70;
+
+    /* Moves the button slightly upwards */
+    transform: translateY(-2px);
+}
+
+/* Provides a visible keyboard focus indicator */
+.hero-button:focus-visible {
+    outline: 3px solid #315d40;
+    outline-offset: 3px;
 }
 
 .hero-image {
+    /* Allows the illustration to share available space */
     flex: 1;
+
+    /* Aligns the illustration to the right */
+    display: flex;
+    justify-content: flex-end;
 }
 
 .hero-image img {
+    /* Makes the image responsive */
     display: block;
     width: 100%;
     height: auto;
+
+    /* Prevents the illustration from becoming too large */
+    max-width: 600px;
 }
 
 
@@ -254,6 +359,18 @@ body {
         gap: 30px;
     }
 
+    /* HERO TABLET ADJUSTMENTS */
+
+    .hero-container {
+        /* Reduces the gap between the two columns */
+        gap: 30px;
+    }
+
+    .hero-image img {
+        /* Keeps the illustration proportional on tablets */
+        max-width: 500px;
+    }
+
 }
 
 /* MOBILE LAYOUT */
@@ -296,6 +413,29 @@ body {
         justify-content: center;
         gap: 15px;
     }
+
+    /* HERO MOBILE ADJUSTMENTS */
+
+    .hero {
+        /* Reduces vertical spacing on smaller screens */
+        padding: 45px 5%;
+    }
+
+    .hero-content {
+        /* Allows text to use the available screen width */
+        max-width: 100%;
+    }
+
+    .hero-image {
+        /* Centres the illustration below the text */
+        justify-content: center;
+    }
+
+    .hero-image img {
+        /* Prevents the illustration from becoming oversized */
+        max-width: 420px;
+    }
+
 
 }
 
@@ -372,3 +512,4 @@ body {
     margin: 0 auto;
     padding: 50px 5%;
 }
+

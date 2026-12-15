@@ -59,11 +59,73 @@ table {
     box-sizing: border-box;
 }
 
+
+                                    /* =========================================
+                                    GLOBAL TYPOGRAPHY
+
+                                    Uses the official Pawsitive Futures
+                                    typography system.
+
+                                    Headings: Poetsen One / Shrikhand
+                                    Navigation and actions: Bricolage Grotesque
+                                    Body text: Nunito
+                                    ========================================= */
+
 body {
+    /* Removes default browser spacing */
     margin: 0;
-    font-family: Arial, sans-serif;
+
+    /* Nunito is the primary body typeface */
+    font-family: 'Nunito', sans-serif;
+
+    /* Navy brand text colour */
     color: #17374e;
 }
+
+                                /* =========================================
+                                BRAND TYPOGRAPHY HIERARCHY
+
+                                Applies the approved fonts to the homepage
+                                headings, navigation, buttons and content.
+                                ========================================= */
+
+/* Main page heading */
+.hero-content h1 {
+    font-family: 'Poetsen One', sans-serif;
+}
+
+/* Section headings */
+.mission-content h2,
+.success-stories h2 {
+    font-family: 'Shrikhand', serif;
+}
+
+/* Individual animal story titles */
+.story-card h3 {
+    font-family: 'Shrikhand', serif;
+}
+
+/* Navigation labels */
+.main-navigation a {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 600;
+}
+
+/* Main call-to-action buttons */
+.hero-button,
+.mission-button {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 600;
+}
+
+/* Supporting paragraphs */
+.hero-content p,
+.mission-content p,
+.stories-intro {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 400;
+}
+
 
 /* Header background and spacing */
 .site-header {

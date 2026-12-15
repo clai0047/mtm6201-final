@@ -1,0 +1,374 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/ /*added using ai prompt in vscode " add meyer web reset css to this file" */
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+
+body {
+	line-height: 1;
+}
+
+ol, ul {
+	list-style: none;
+}
+
+blockquote, q {
+	quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
+/* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #17374e;
+}
+
+/* Header background and spacing */
+.site-header {
+    background-color: #e3f0cf;
+    padding: 15px 5%;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Logo sizing */
+.logo img {
+    display: block;
+    width: 190px;
+    height: auto;
+}
+
+/* Navigation layout */
+.main-navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-navigation a {
+    color: #17374e;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.main-navigation a:hover,
+.main-navigation a:focus {
+    color: #315d40;
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background: white;
+    padding: 10px;
+    z-index: 10;
+}
+
+
+/* Hero section layout */
+.hero {
+    background-color: #f3dfc3;
+    padding: 60px 5%;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #17374e;
+    line-height: 1.2;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #315d40;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 450px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #f8b18a;
+    color: #17374e;
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button:hover,
+.hero-button:focus {
+    background-color: #e99b70;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* Success stories section */
+.success-stories {
+    background-color: #e3f0cf;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.stories-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.success-stories h2 {
+    color: #17374e;
+    font-size: 36px;
+}
+
+.stories-intro {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.story-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.story-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.story-card h3 {
+    color: #315d40;
+}
+
+.story-card a {
+    display: inline-block;
+    color: #17374e;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* TABLET LAYOUT */
+@media screen and (max-width: 1000px) {
+
+    .stories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .mission-container {
+        gap: 30px;
+    }
+
+}
+
+/* MOBILE LAYOUT */
+@media screen and (max-width: 650px) {
+
+    .stories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-container,
+    .mission-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image,
+    .mission-image {
+        width: 100%;
+    }
+
+    .mission-content h2 {
+        font-size: 32px;
+    }
+
+    .header-container {
+        flex-direction: column;
+    }
+
+    .main-navigation ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+
+.mission-section {
+    background-color: #f3dfc3;
+    padding: 70px 5%;
+}
+
+.mission-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.mission-image {
+    flex: 1;
+}
+
+.mission-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.mission-content {
+    flex: 1;
+}
+
+.mission-content h2 {
+    font-size: 38px;
+    color: #315d40;
+}
+
+.mission-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #17374e;
+}
+
+.mission-button {
+    display: inline-block;
+    background-color: #f8b18a;
+    color: #17374e;
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.mission-button:hover,
+.mission-button:focus {
+    background-color: #e99b70;
+}
+
+/* Full-width community image */
+.mission-section {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.community-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Mission text underneath the image */
+.mission-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 5%;
+}

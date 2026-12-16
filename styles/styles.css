@@ -80,16 +80,16 @@ body {
 
     /* Navy brand text colour */
     color: #17374e;
-    
+
     line-height: 1.5;
 }
 
-                                /* =========================================
-                                BRAND TYPOGRAPHY HIERARCHY
+                                    /* =========================================
+                                    BRAND TYPOGRAPHY HIERARCHY
 
-                                Applies the approved fonts to the homepage
-                                headings, navigation, buttons and content.
-                                ========================================= */
+                                    Applies the approved fonts to the homepage
+                                    headings, navigation, buttons and content.
+                                    ========================================= */
 
 /* Main page heading */
 .hero-content h1 {
@@ -358,7 +358,7 @@ body {
 
 /* Success stories section */
 .success-stories {
-    background-color: #e3f0cf;
+    background-color: #e2f0cb;
     padding: 60px 5%;
     text-align: center;
 }
@@ -387,11 +387,11 @@ body {
 
 
 
-                            /* =========================================
-                            SUCCESS STORY CARDS asked chat gpt about codes 
+                                        /* =========================================
+                                        SUCCESS STORY CARDS asked chat gpt about codes 
 
-                            Cream cards with a smooth peach hover effect.
-                            ========================================= */
+                                        Cream cards with a smooth peach hover effect.
+                                        ========================================= */
 
 .story-card {
     background-color: #F1E6D6;
@@ -501,18 +501,18 @@ body {
 
 
 
-                                /* =========================================
-                                COMMUNITY IMAGE AND MISSION SECTION
+                                        /* =========================================
+                                        COMMUNITY IMAGE AND MISSION SECTION
 
-                                Displays the community illustration across
-                                the page, followed by the mission statement.
+                                        Displays the community illustration across
+                                        the page, followed by the mission statement.
 
-                                HTML elements:
-                                - .mission-section
-                                - .community-image
-                                - .mission-content
-                                - .mission-button
-                                ========================================= */
+                                        HTML elements:
+                                        - .mission-section
+                                        - .community-image
+                                        - .mission-content
+                                        - .mission-button
+                                        ========================================= */
 
 /* Main mission section */
 .mission-section {
@@ -704,4 +704,194 @@ body {
         /* Improves paragraph readability */
         font-size: 16px;
     }
+    @media screen and (max-width: 650px) {
+
+    .footer-brand,
+    .footer-links {
+        text-align: center;
+    }
+
+    .footer-logo img {
+        margin: 0 auto;
+    }
+
+    .footer-brand p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+}
+                            /* Accessibility: Reduce animations when requested -
+                            
+                            chat prompted this after 
+                            helping me with hover cards it seems like an easy thing to add that could 
+                            potentially improve accessibility alot for users with 
+                            visual hyper-sensitivities, or migraines was the first thing I thought of */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .story-card,
+    .story-card a,
+    .hero-button,
+    .mission-button {
+        transition: none;
+    }
+
+    .story-card:hover,
+    .hero-button:hover,
+    .mission-button:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   SITE FOOTER
+
+   Desktop:
+   Three-column layout
+
+   Tablet and mobile:
+   Stacked layout
+
+   Uses Pawsitive Futures brand colours.
+   ========================================= */
+
+/* Main footer */
+.site-footer {
+    background-color: #E2F0CB;
+    color: #17374e;
+    padding: 50px 5% 0;
+}
+
+/* Footer content layout */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+}
+
+/* Footer logo */
+.footer-logo img {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Brand description */
+.footer-brand p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 350px;
+    margin-top: 20px;
+}
+
+/* Footer column headings */
+.footer-links h2 {
+    font-family: 'Shrikhand', serif;
+    font-size: 22px;
+    color: #315d40;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* Footer navigation lists */
+.footer-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Footer navigation spacing */
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+/* Footer navigation links */
+.footer-links a {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #17374e;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+/* Footer link hover */
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    color: #315d40;
+    text-decoration: underline;
+}
+
+/* Footer copyright area */
+.footer-bottom {
+    border-top: 1px solid rgba(23, 55, 78, 0.2);
+    text-align: center;
+    padding: 18px 0;
+}
+
+/* Copyright text */
+.footer-bottom p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =========================================
+   FOOTER - TABLET LAYOUT
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================
+   FOOTER - MOBILE LAYOUT
+   ========================================= */
+
+@media screen and (max-width: 650px) {
+
+    .site-footer {
+        padding: 40px 6% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-bottom: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-logo img {
+        width: 170px;
+    }
+
+    .footer-links h2 {
+        font-size: 20px;
+    }
+
+    .footer-bottom {
+        padding: 18px 0;
+    }
+
 }

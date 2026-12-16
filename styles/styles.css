@@ -914,10 +914,9 @@ body {
                     The hero uses a centred layout to introduce the page clearly. 
                     The maximum width prevents the introductory paragraph from becoming too wide on desktop screens.
                     ========================================= */
-
 .help-hero {
     background-color: #F1DCBF;
-    padding: 80px 5%;
+    padding: 45px 5% 0;
     text-align: center;
 }
 
@@ -926,19 +925,44 @@ body {
     margin: 0 auto;
 }
 
-.help-hero-content h1 {
-    font-family: 'Shrikhand', serif;
-    font-size: 52px;
-    color: #17374e;
+/* Shared title badge styling for main pages */
+.page-title-badge {
     margin: 0 0 20px;
+    text-align: center;
 }
 
+.page-title-badge img {
+    display: block;
+    width: 500px;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto;
+    
+}
+/* Main page title background */
+.page-title-section {
+    background-color: #F1DCBF;
+    padding: 35px 5%;
+    text-align: center;
+}
 .help-hero-content p {
     font-family: 'Nunito', sans-serif;
     font-size: 19px;
     line-height: 1.7;
     color: #17374e;
     max-width: 750px;
+    margin: 0 auto;
+}
+/* Ways to Help hero illustration */
+.help-hero-image {
+    margin: 30px auto 0;
+    max-width: 850px;
+}
+
+.help-hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
     margin: 0 auto;
 }
 
@@ -1227,7 +1251,12 @@ body {
     .help-cta p {
         font-size: 16px;
     }
-
+.help-hero-title img {
+    width: 340px;
+}
+.page-title-badge img {
+    width: 340px;
+}
 }
 
                                         /* =========================================
@@ -1917,3 +1946,9 @@ body {
     }
 }
 
+/* Shared background band behind main page title badges */
+.page-title-section {
+    background-color: #E2F0CB;
+    padding: 5px 5%;
+    text-align: center;
+}

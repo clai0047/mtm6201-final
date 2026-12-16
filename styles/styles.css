@@ -1724,3 +1724,176 @@ body {
         padding: 30px 6%;
     }
 }
+
+
+                                        /* =================================
+                                        RESOURCE CATEGORY PAGES
+                                        ================================= */
+
+.resource-page {
+    background-color: #F1DCBF;
+}
+
+.resource-page-hero {
+    background-color: #E2F0CB;
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.resource-page-hero h1 {
+    color: #315D40;
+    font-family: 'Shrikhand', serif;
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.resource-page-hero p {
+    color: #315D40;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.resource-card-section {
+    padding: 55px 5%;
+}
+
+.resource-card-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+}
+
+.resource-card {
+    background-color: #F1E6D6;
+    border-radius: 30px;
+    padding: 30px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.resource-card img {
+    width: 150px;
+    height: 115px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+
+.resource-card h2 {
+    color: #315D40;
+    font-family: 'Shrikhand', serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.resource-card p {
+    color: #17374e;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.resource-card-link {
+    color: #315D40;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: auto;
+}
+
+.resource-contact {
+    background-color: #315D40;
+    padding: 20px;
+    text-align: center;
+}
+
+.resource-contact h2 {
+    color: white;
+    font-family: 'Shrikhand', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.resource-contact a {
+    display: inline-block;
+    background-color: #F8B18A;
+    color: #17374e;
+    padding: 9px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resource-contact a:hover,
+.resource-contact a:focus-visible {
+    background-color: #E99B70;
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+.resource-back {
+    display: block;
+    background-color: #E2F0CB;
+    color: #315D40;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resource-back:hover,
+.resource-back:focus-visible {
+    color: #17374e;
+    text-decoration: underline;
+}
+
+/* Tablet */
+@media screen and (max-width: 1000px) {
+    .resource-card-grid {
+        gap: 20px;
+    }
+
+    .resource-card {
+        padding: 25px 18px;
+    }
+
+    .resource-page-hero h1 {
+        font-size: 40px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 650px) {
+    .resource-page-hero {
+        padding: 30px 6%;
+    }
+
+    .resource-page-hero h1 {
+        font-size: 34px;
+    }
+
+    .resource-page-hero p {
+        font-size: 17px;
+    }
+
+    .resource-card-section {
+        padding: 35px 6%;
+    }
+
+    .resource-card-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 340px;
+    }
+
+    .resource-card {
+        padding: 25px;
+    }
+
+    .resource-card img {
+        width: 145px;
+        height: 110px;
+    }
+}

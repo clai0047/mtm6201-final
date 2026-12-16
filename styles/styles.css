@@ -744,17 +744,17 @@ body {
     }
 }
 
-/* =========================================
-   SITE FOOTER
+                                        /* =========================================
+                                        SITE FOOTER
 
-   Desktop:
-   Three-column layout
+                                        Desktop:
+                                        Three-column layout
 
-   Tablet and mobile:
-   Stacked layout
+                                        Tablet and mobile:
+                                        Stacked layout
 
-   Uses Pawsitive Futures brand colours.
-   ========================================= */
+                                        Uses Pawsitive Futures brand colours.
+                                        ========================================= */
 
 /* Main footer */
 .site-footer {
@@ -844,9 +844,9 @@ body {
     margin: 0;
 }
 
-/* =========================================
-   FOOTER - TABLET LAYOUT
-   ========================================= */
+                                /* =========================================
+                                FOOTER - TABLET LAYOUT
+                                ========================================= */
 
 @media screen and (max-width: 1000px) {
 
@@ -862,9 +862,9 @@ body {
 }
 
 
-/* =========================================
-   FOOTER - MOBILE LAYOUT
-   ========================================= */
+                                /* =========================================
+                                FOOTER - MOBILE LAYOUT
+                                ========================================= */
 
 @media screen and (max-width: 650px) {
 
@@ -896,21 +896,21 @@ body {
 
 }
 
-/* =========================================
-   WAYS TO HELP - HERO SECTION
+                    /* =========================================
+                    WAYS TO HELP - HERO SECTION
 
-   Introduces the different ways visitors
-   can support Pawsitive Futures.
+                    Introduces the different ways visitors
+                    can support Pawsitive Futures.
 
-   Design:
-   - Warm sand background
-   - Navy main heading
-   - Forest green accent
-   - Centred content
+                    Design:
+                    - Warm sand background
+                    - Navy main heading
+                    - Forest green accent
+                    - Centred content
 
-   The hero uses a centred layout to introduce the page clearly. 
-   The maximum width prevents the introductory paragraph from becoming too wide on desktop screens.
-   ========================================= */
+                    The hero uses a centred layout to introduce the page clearly. 
+                    The maximum width prevents the introductory paragraph from becoming too wide on desktop screens.
+                    ========================================= */
 
 .help-hero {
     background-color: #F1DCBF;
@@ -939,22 +939,22 @@ body {
     margin: 0 auto;
 }
 
-/* =========================================
-   WAYS TO HELP - OPPORTUNITY CARDS
+                    /* =========================================
+                    WAYS TO HELP - OPPORTUNITY CARDS
 
-   Displays three ways visitors can help:
-   - Volunteer
-   - Foster
-   - Adopt
+                    Displays three ways visitors can help:
+                    - Volunteer
+                    - Foster
+                    - Adopt
 
-   CSS Grid creates the desktop layout.
-   CSS Grid is used to arrange the three cards in equal columns.
-   Flexbox inside each card keeps the content organized vertically and helps align the action links consistently.
+                    CSS Grid creates the desktop layout.
+                    CSS Grid is used to arrange the three cards in equal columns.
+                    Flexbox inside each card keeps the content organized vertically and helps align the action links consistently.
 
-    The hover transitions provide visual feedback when visitors interact with the cards.
-   ========================================= */
+                        The hover transitions provide visual feedback when visitors interact with the cards.
+                    ========================================= */
 
-.help-options {
+                    .help-options {
     background-color: #E2F0CB;
     padding: 70px 5%;
 }
@@ -1083,12 +1083,12 @@ body {
     transform: translateY(-2px);
 }
 
-/* =========================================
-   WAYS TO HELP - CLOSING CTA
+                                        /* =========================================
+                                        WAYS TO HELP - CLOSING CTA
 
-   Reinforces the organization's mission
-   and encourages visitors to participate.
-   ========================================= */
+                                        Reinforces the organization's mission
+                                        and encourages visitors to participate.
+                                        ========================================= */
 
 .help-cta {
     background-color: #315D40;
@@ -1144,9 +1144,9 @@ body {
     transform: translateY(-3px);
 }
 
-/* =========================================
-   WAYS TO HELP - TABLET LAYOUT
-   ========================================= */
+                                    /* =========================================
+                                    WAYS TO HELP - TABLET LAYOUT
+                                    ========================================= */
 
 @media screen and (max-width: 1000px) {
 
@@ -1169,9 +1169,9 @@ body {
 }
 
 
-/* =========================================
-   WAYS TO HELP - MOBILE LAYOUT
-   ========================================= */
+                                    /* =========================================
+                                    WAYS TO HELP - MOBILE LAYOUT
+                                    ========================================= */
 
 @media screen and (max-width: 650px) {
 
@@ -1222,6 +1222,284 @@ body {
     }
 
     .help-cta p {
+        font-size: 16px;
+    }
+
+}
+
+                                        /* =========================================
+                                        SUCCESS STORIES - HERO
+                                        ========================================= */
+
+.stories-hero {
+    background-color: #F1DCBF;
+    padding: 75px 5%;
+    text-align: center;
+}
+
+.stories-hero-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.stories-hero h1 {
+    font-family: 'Shrikhand', serif;
+    font-size: 48px;
+    color: #17374e;
+    margin: 0 0 20px;
+}
+
+.stories-hero p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto;
+    color: #17374e;
+}
+
+
+                                            /* =========================================
+                                            SUCCESS STORIES - GALLERY
+                                            ========================================= */
+
+.stories-gallery {
+    background-color: #E2F0CB;
+    padding: 65px 5%;
+}
+
+.stories-gallery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.stories-gallery h2 {
+    font-family: 'Shrikhand', serif;
+    font-size: 36px;
+    color: #315d40;
+    margin-top: 0;
+}
+
+.stories-gallery-intro {
+    font-family: 'Nunito', sans-serif;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+/* Vertical layout for all four animal stories */
+
+.stories-gallery-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* Individual animal story sections */
+
+.success-card {
+    background-color: #F1E6D6;
+    border-radius: 15px;
+    padding: 30px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+
+    text-align: left;
+
+    transition: background-color 0.4s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.success-card:hover {
+    background-color: #F8DCC8;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(23, 55, 78, 0.12);
+}
+
+/* Animal story image */
+
+.success-card img {
+    display: block;
+    width: 40%;
+    max-width: 350px;
+    height: 280px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Animal story text */
+
+.success-card-content {
+    flex: 1;
+}
+
+.success-card-content h3 {
+    font-family: 'Shrikhand', serif;
+    font-size: 26px;
+    color: #315d40;
+    margin-bottom: 15px;
+}
+
+.success-card-content p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #17374e;
+    margin-bottom: 15px;
+}
+
+.success-card-content strong {
+    display: block;
+    color: #315d40;
+    margin-top: 18px;
+    line-height: 1.5;
+}
+
+
+                                        /* =========================================
+                                        SUCCESS STORIES - CLOSING CTA
+                                        ========================================= */
+
+.stories-cta {
+    background-color: #315D40;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.stories-cta-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.stories-cta h2 {
+    font-family: 'Shrikhand', serif;
+    font-size: 36px;
+    color: #FFFFFF;
+    margin-top: 0;
+}
+
+.stories-cta p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #FFFFFF;
+}
+
+.stories-cta-button {
+    display: inline-block;
+    background-color: #F8B18A;
+    color: #17374e;
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.stories-cta-button:hover,
+.stories-cta-button:focus-visible {
+    background-color: #E99B70;
+    transform: translateY(-3px);
+}
+
+                                    /* =========================================
+                                    SUCCESS STORIES - TABLET
+                                    ========================================= */
+
+
+@media screen and (max-width: 1000px) {
+
+    /* Keeps the stories stacked vertically */
+    .stories-gallery-grid {
+        gap: 25px;
+    }
+
+    /* Slightly reduces card spacing */
+    .success-card {
+        padding: 25px;
+        gap: 25px;
+    }
+
+    /* Adjusts image size for tablet screens */
+    .success-card img {
+        width: 38%;
+        height: 240px;
+    }
+
+    .stories-hero h1 {
+        font-size: 42px;
+    }
+
+}
+
+                                            /* =========================================
+                                            SUCCESS STORIES - MOBILE
+                                            ========================================= */
+
+@media screen and (max-width: 650px) {
+
+    .stories-hero {
+        padding: 50px 6%;
+    }
+
+    .stories-hero h1 {
+        font-size: 32px;
+    }
+
+    .stories-hero p {
+        font-size: 16px;
+    }
+
+    .stories-gallery {
+        padding: 45px 6%;
+    }
+
+    .stories-gallery h2 {
+        font-size: 29px;
+    }
+
+   /* Stacks the stories vertically on mobile */
+.stories-gallery-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Places the image above the story text */
+.success-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px;
+    gap: 15px;
+}
+
+/* Keeps images contained and centred */
+.success-card img {
+    width: 100%;
+    max-width: 280px;
+    height: 220px;
+}
+
+    .stories-cta {
+        padding: 45px 6%;
+    }
+
+    .stories-cta h2 {
+        font-size: 28px;
+    }
+
+    .stories-cta p {
         font-size: 16px;
     }
 

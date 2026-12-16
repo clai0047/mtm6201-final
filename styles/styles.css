@@ -726,19 +726,22 @@ body {
                             chat prompted this after 
                             helping me with hover cards it seems like an easy thing to add that could 
                             potentially improve accessibility alot for users with 
-                            visual hyper-sensitivities, or migraines was the first thing I thought of */
+                            visual hyper-sensitivities, or migraines was the first thing I thought of, adding sections when new hover
+                            effects are added */
 
 @media (prefers-reduced-motion: reduce) {
 
     .story-card,
     .story-card a,
     .hero-button,
+    .resource-card,
     .mission-button {
         transition: none;
     }
 
     .story-card:hover,
     .hero-button:hover,
+    .resource-card:hover,
     .mission-button:hover {
         transform: none;
     }
@@ -1765,14 +1768,30 @@ body {
     gap: 35px;
 }
 
+/* Individual resource cards */
 .resource-card {
     background-color: #F1E6D6;
     border-radius: 30px;
     padding: 30px 25px;
     text-align: center;
+
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    border: 1px solid #E5D8C5;
+
+    /* Smooth interaction to match the other website cards */
+    transition: background-color 0.4s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Subtle hover effect */
+.resource-card:hover {
+    background-color: #F8DCC8;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(23, 55, 78, 0.12);
 }
 
 .resource-card img {
@@ -1897,3 +1916,4 @@ body {
         height: 110px;
     }
 }
+

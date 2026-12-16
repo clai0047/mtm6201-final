@@ -895,3 +895,334 @@ body {
     }
 
 }
+
+/* =========================================
+   WAYS TO HELP - HERO SECTION
+
+   Introduces the different ways visitors
+   can support Pawsitive Futures.
+
+   Design:
+   - Warm sand background
+   - Navy main heading
+   - Forest green accent
+   - Centred content
+
+   The hero uses a centred layout to introduce the page clearly. 
+   The maximum width prevents the introductory paragraph from becoming too wide on desktop screens.
+   ========================================= */
+
+.help-hero {
+    background-color: #F1DCBF;
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.help-hero-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.help-hero-content h1 {
+    font-family: 'Shrikhand', serif;
+    font-size: 52px;
+    color: #17374e;
+    margin: 0 0 20px;
+}
+
+.help-hero-content p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #17374e;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   WAYS TO HELP - OPPORTUNITY CARDS
+
+   Displays three ways visitors can help:
+   - Volunteer
+   - Foster
+   - Adopt
+
+   CSS Grid creates the desktop layout.
+   CSS Grid is used to arrange the three cards in equal columns.
+   Flexbox inside each card keeps the content organized vertically and helps align the action links consistently.
+
+    The hover transitions provide visual feedback when visitors interact with the cards.
+   ========================================= */
+
+.help-options {
+    background-color: #E2F0CB;
+    padding: 70px 5%;
+}
+
+.help-options-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Section heading */
+.help-options h2 {
+    font-family: 'Shrikhand', serif;
+    font-size: 36px;
+    color: #315d40;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Introductory paragraph */
+.help-options-intro {
+    font-family: 'Nunito', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0 auto 40px;
+    max-width: 650px;
+}
+
+/* Three-column card layout */
+.help-options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Individual opportunity cards */
+.help-card {
+    background-color: #F1E6D6;
+    padding: 30px 24px;
+    border-radius: 16px;
+    border: 1px solid #E5D8C5;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transition: background-color 0.4s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Card colour variations */
+.volunteer-card {
+    background-color: #F1E6D6;
+}
+
+.foster-card {
+    background-color: #F8DCC8;
+}
+
+.adoption-card {
+    background-color: #F1E6D6;
+}
+
+/* Card hover interaction */
+.help-card:hover {
+    background-color: #F8DCC8;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(23, 55, 78, 0.12);
+}
+
+/* Opportunity card headings */
+.help-card h3 {
+    font-family: 'Shrikhand', serif;
+    font-size: 26px;
+    color: #315d40;
+    margin: 15px 0;
+}
+
+/* Opportunity descriptions */
+.help-card p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #17374e;
+    margin-bottom: 25px;
+}
+
+/* Opportunity card illustrations
+   These rules will apply when images
+   are added to the HTML. */
+
+.help-card img {
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    height: 190px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* Card action links */
+.help-card-button {
+    display: inline-block;
+    margin-top: auto;
+
+    background-color: #F8B18A;
+    color: #17374e;
+
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+
+    padding: 13px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Card button hover and keyboard focus */
+.help-card-button:hover,
+.help-card-button:focus-visible {
+    background-color: #E99B70;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   WAYS TO HELP - CLOSING CTA
+
+   Reinforces the organization's mission
+   and encourages visitors to participate.
+   ========================================= */
+
+.help-cta {
+    background-color: #315D40;
+    padding: 65px 5%;
+    text-align: center;
+}
+
+.help-cta-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* CTA heading */
+.help-cta h2 {
+    font-family: 'Shrikhand', serif;
+    font-size: 36px;
+    line-height: 1.3;
+    color: #FFFFFF;
+    margin: 0 0 20px;
+}
+
+/* CTA paragraph */
+.help-cta p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #FFFFFF;
+    margin-bottom: 25px;
+}
+
+/* CTA button */
+.help-cta-button {
+    display: inline-block;
+
+    background-color: #F8B18A;
+    color: #17374e;
+
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* CTA hover */
+.help-cta-button:hover,
+.help-cta-button:focus-visible {
+    background-color: #E99B70;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   WAYS TO HELP - TABLET LAYOUT
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+    .help-options-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .help-hero-content h1 {
+        font-size: 44px;
+    }
+
+    .help-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 50%;
+        width: 100%;
+        justify-self: center;
+    }
+
+}
+
+
+/* =========================================
+   WAYS TO HELP - MOBILE LAYOUT
+   ========================================= */
+
+@media screen and (max-width: 650px) {
+
+    .help-hero {
+        padding: 55px 6%;
+    }
+
+    .help-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .help-hero-content p {
+        font-size: 16px;
+    }
+
+    .help-options {
+        padding: 45px 6%;
+    }
+
+    .help-options h2 {
+        font-size: 30px;
+    }
+
+    .help-options-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .help-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .help-card {
+        padding: 25px 20px;
+    }
+
+    .help-card h3 {
+        font-size: 24px;
+    }
+
+    .help-cta {
+        padding: 45px 6%;
+    }
+
+    .help-cta h2 {
+        font-size: 28px;
+    }
+
+    .help-cta p {
+        font-size: 16px;
+    }
+
+}

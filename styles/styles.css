@@ -913,7 +913,8 @@ body {
 
 /* Shared title badge styling for main pages */
 .page-title-badge {
-    margin: 0 0 20px;
+    display: block;
+    margin: 0 auto;
     text-align: center;
 }
 
@@ -923,7 +924,6 @@ body {
     max-width: 90%;
     height: auto;
     margin: 0 auto;
-    
 }
 /* Main page title background */
 .page-title-section {

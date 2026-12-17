@@ -704,23 +704,9 @@ body {
         /* Improves paragraph readability */
         font-size: 16px;
     }
-    @media screen and (max-width: 650px) {
-
-    .footer-brand,
-    .footer-links {
-        text-align: center;
-    }
-
-    .footer-logo img {
-        margin: 0 auto;
-    }
-
-    .footer-brand p {
-        margin-left: auto;
-        margin-right: auto;
-    }
+   
 }
-}
+
                             /* Accessibility: Reduce animations when requested -
                             
                             chat prompted this after 
@@ -1275,7 +1261,7 @@ body {
 }
 
 .stories-hero h1 {
-    font-family: 'Shrikhand', serif;
+ font-family: 'Poetsen One', sans-serif;
     font-size: 48px;
     color: #17374e;
     margin: 0 0 20px;
@@ -1373,12 +1359,39 @@ body {
     flex: 1;
 }
 
+/* Individual success story title bubbles */
 .success-card-content h3 {
+    display: inline-block;
     font-family: 'Shrikhand', serif;
-    font-size: 26px;
-    color: #315d40;
+    font-size: 24px;
+    font-weight: normal;
+    color: #17374e;
+    padding: 10px 22px;
+    border-radius: 50px;
     margin-bottom: 15px;
 }
+
+/* Frankie and Cloud - soft pink */
+.frankie-title {
+    background-color: #EABBD0;
+}
+
+/* Mo and Buttons - sage green */
+.mo-title {
+    background-color: #C6D9AC;
+}
+
+/* Yasmin and Mr. Stripes - aqua */
+.yasmin-title {
+    background-color: #A8D5D0;
+}
+
+/* Mavin and Max - golden yellow */
+.mavin-title {
+    background-color: #E4CC7E;
+}
+
+
 
 .success-card-content p {
     font-family: 'Nunito', sans-serif;
@@ -1388,12 +1401,15 @@ body {
     margin-bottom: 15px;
 }
 
-.success-card-content strong {
-    display: block;
-    color: #315d40;
-    margin-top: 18px;
-    line-height: 1.5;
+
+
+/* Success Stories - image backgrounds */
+.success-card > img {
+    background-color: #DBE3DA;
+    border-radius: 12px;
+    padding: 12px;
 }
+
 
 
                                         /* =========================================
@@ -1764,12 +1780,17 @@ body {
 
 .resource-page {
     background-color: #F1DCBF;
+    display: flow-root;
 }
 
 .resource-page-hero {
     background-color: #E2F0CB;
     padding: 35px 5%;
     text-align: center;
+    width: 60%;
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 50%;
 }
 
 .resource-page-hero h1 {
@@ -1951,4 +1972,58 @@ body {
     background-color: #E2F0CB;
     padding: 5px 5%;
     text-align: center;
+}
+/* Coral bubble hover for success story links */
+.story-card a {
+    position: relative;
+    isolation: isolate;
+    display: inline-block;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: transform 0.3s ease;
+}
+
+.story-card a::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    background-color: #f8b18a;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: transform 0.35s ease;
+    z-index: -1;
+}
+
+.story-card a:hover::before {
+    transform: scale(1);
+}
+
+.story-card a:hover {
+    transform: translateY(-2px);
+}
+
+.story-card a:focus-visible {
+    outline: 3px solid #315d40;
+    outline-offset: 5px;
+}
+
+/* Pet Care Guides - pink */
+.pet-care-hero {
+    background-color: #EABBD0;
+}
+
+/* Training Modules - sage green */
+.training-hero {
+    background-color: #C6D9AC;
+}
+
+/* Fostering Support - aqua */
+.fostering-hero {
+    background-color: #A8D5D0;
+}
+
+/* Adoption Support - golden yellow */
+.adoption-hero {
+    background-color: #E4CC7E;
 }

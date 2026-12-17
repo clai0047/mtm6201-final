@@ -1,5 +1,13 @@
 # mtm6201-final
 
+
+I used my interactive figma prototypes as well as breaking it down into sections to make a plan for developing the website. At first it felt overwhelming but after making the header and nav and footer, it started to come together quickly and feel more manageble. A challenge that I encontered is a silly mistake like usual...I spent a long time trying to specificially target text in my other pages to change the font. I wondered why my home/our mission pages typography was working perfectly fine but not showing up on other pages? I spent probably half an hour trouble shooting codes and trying slighty different things to see if it would work. Finally i turn to chat asking why it wasn't working or what was overriding it. It said my css looks good, did i forget to put my google fonts in the html? 
+
+I thought no, that was one of the first things I did. I put them in the index.html. Then it hit me. I had forgotten to put my four google fonts in the SEVEN other pages html and that was the issue. Obviously I immediatly did that and the fonts loaded promptly. It was very cool to see how the website flowed and looked a lot more cohesive and professional with just that one fix. A simple step I wont soon forget again! I also learned how to code the "bubble effect" on the hover "read their story" on my main page. I was looking through different options and thought it fit the playful theme well. 
+
+I did end up making 8 pages, I had already designed more in my figma prototype. The care circle on "care resources" leads to 4 separate pages with info cards, most buttons on site are functional. There are some buttons on the site that lead to pages that would be made if it were a functional site. 
+
+
 Interactive prototypes:
 
 desktop:  [https://www.figma.com/design/srBepUgy2lcTfPh8GY2n5u/Mac_C_Interactive-Prototype?node-id=2214-16&p=f&t=HVqp0F9MuPLxTJeC-0](https://www.figma.com/design/srBepUgy2lcTfPh8GY2n5u/Mac_C_Interactive-Prototype?node-id=2214-16&t=HVqp0F9MuPLxTJeC-1)
@@ -59,4 +67,11 @@ images for page heading / logos  made using a mix of original designs and chat g
 <img width="2172" height="724" alt="WaystoHelp Badge2" src="https://github.com/user-attachments/assets/c5045208-6721-4506-bf90-56de6f8c482b" />
 <img width="1303" height="1207" alt="numberbadge" src="https://github.com/user-attachments/assets/98f64302-5fda-4fc5-b571-5cfafc9367c9" />
 <img width="1223" height="1286" alt="pawonlylogo" src="https://github.com/user-attachments/assets/d9260b56-ff96-438e-8e66-a7821b5f213f" />
+
+
+TYPOGRAPHY
+
+"https://fonts.googleapis.com" 
+"https://fonts.gstatic.com"
+"https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Nunito:wght@400;500;600;700;800&family=Poetsen+One&family=Shrikhand&display=swap"
 
